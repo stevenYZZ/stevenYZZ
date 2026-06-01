@@ -1,0 +1,81 @@
+:root {
+  --teal: #1f9d8f;
+  --teal-dark: #178277;
+  --bg: #0f1722;
+  --panel: #16202c;
+  --text: #e8eef0;
+  --muted: #8aa0a8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  user-select: none;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 20px;
+}
+
+h1 { font-size: 20px; margin: 0; }
+.hint { color: var(--muted); font-size: 12px; text-align: center; margin: 0; }
+
+/* 进度环：用 conic-gradient 画一圈进度 */
+.ring {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: conic-gradient(var(--teal) 0deg, #25323f 0deg);
+  display: grid;
+  place-items: center;
+  margin: 6px 0;
+}
+.ring-inner {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.time { font-size: 38px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.state { font-size: 12px; color: var(--muted); }
+
+.controls { display: flex; gap: 10px; }
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 9px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  background: #25323f;
+  color: var(--text);
+  transition: filter .15s;
+}
+button:hover { filter: brightness(1.15); }
+button.primary { background: var(--teal); color: #04201c; font-weight: 600; }
+
+.interval { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.interval input {
+  width: 60px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  border: 1px solid #2c3b48;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 14px;
+  text-align: center;
+}
+
+.tip { color: var(--muted); font-size: 11px; text-align: center; margin: 2px 0 0; }

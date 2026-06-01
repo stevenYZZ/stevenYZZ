@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>护眼提醒</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>👁 护眼提醒</h1>
+      <p class="hint">遵循 20-20-20 法则：每隔一段时间，远眺并起身活动一下。</p>
+
+      <div class="ring" id="ring">
+        <div class="ring-inner">
+          <div class="time" id="time">20:00</div>
+          <div class="state" id="state">已暂停</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="toggle" class="primary">开始</button>
+        <button id="reset">重置</button>
+      </div>
+
+      <label class="interval">
+        提醒间隔
+        <input id="interval" type="number" min="1" max="180" value="20" /> 分钟
+      </label>
+
+      <p class="tip">关闭窗口不会退出，App 会继续在菜单栏后台计时。</p>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

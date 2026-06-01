@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.eyecare.reminder</string>
+
+    <!-- 要运行的脚本，安装时由 install.sh 自动替换为真实绝对路径 -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>__SCRIPT_PATH__</string>
+    </array>
+
+    <!-- 每隔多少秒运行一次：1200 秒 = 20 分钟。想改间隔就改这个数字。 -->
+    <key>StartInterval</key>
+    <integer>1200</integer>
+
+    <!-- 加载/登录时不立即弹一次（设为 true 则一登录就提醒） -->
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/eyecare.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/eyecare.err.log</string>
+</dict>
+</plist>
